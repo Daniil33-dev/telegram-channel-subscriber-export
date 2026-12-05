@@ -1,0 +1,12 @@
+/.telegram-private/
+/exports/
+/.venv/
+__pycache__/
+*.py[cod]
+*.session*
+*.sqlite*
+*.db
+*.csv
+*.jsonl
+.env
+.env.*
